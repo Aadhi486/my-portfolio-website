@@ -13,6 +13,7 @@ function App() {
   const [text, setText] = useState("");
   const [index, setIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
+  const [navOpen, setNavOpen] = useState(false);
 
   useEffect(() => {
     const current = words[index];
@@ -48,15 +49,39 @@ function App() {
           </a>
         </div>
 
-        <nav className="nav" role="navigation">
-          <a href="#hero">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#resume">Resume</a>
-          <a href="#education">Education</a>
-          <a href="#contact">Contact</a>
-        </nav>
+        <button
+          className="hamburger"
+          onClick={() => setNavOpen(!navOpen)}
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+
+        <div className={`nav-container ${navOpen ? "open" : ""}`}>
+          <nav className="nav" role="navigation">
+            <a href="#hero" onClick={() => setNavOpen(false)}>
+              Home
+            </a>
+            <a href="#about" onClick={() => setNavOpen(false)}>
+              About
+            </a>
+            <a href="#skills" onClick={() => setNavOpen(false)}>
+              Skills
+            </a>
+            <a href="#projects" onClick={() => setNavOpen(false)}>
+              Projects
+            </a>
+            <a href="#resume" onClick={() => setNavOpen(false)}>
+              Resume
+            </a>
+            <a href="#education" onClick={() => setNavOpen(false)}>
+              Education
+            </a>
+            <a href="#contact" onClick={() => setNavOpen(false)}>
+              Contact
+            </a>
+          </nav>
+        </div>
       </header>
 
       <main>
