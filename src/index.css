@@ -1,0 +1,29 @@
+/* index.css — keep only valid CSS here.
+   Move HTML/JS includes (doctype, <html>, <head>, Tailwind CDN, fonts, and scripts)
+   into your public/index.html (React) or equivalent entry HTML. */
+
+/* Import the Poppins font used in the project */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.typing::after {
+  content: "|";
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
