@@ -12,7 +12,7 @@ This is my personal portfolio website built with React and Vite. It showcases my
 - **Tech Stack**: React (for components and state), Vite (build tool), Vanilla CSS (styling with flexbox/grid/media queries), HTML5 semantics for accessibility.
 - **Deployment**: Hosted on Netlify for fast, automatic deploys from GitHub.
 
-Live Demo: [portfolio.netlify.app](https://portfolio.netlify.app)
+Live Demo: [portfolio.netlify.app](https://aadhithyan-portfolio.netlify.app)
 
 ## Tech Stack
 
